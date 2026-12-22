@@ -18,4 +18,4 @@ You are required to write a concise inline report within this Jupyter Notebook. 
 - describe the approaches and techniques implemented at each part of the machine learning pipeline
 - document the experiments conducted, including alternative methods and parameter settings investigated, and explain the reasons for exploring them
 - present and compare the performance of your designed pipelines using appropriate reporting and visualisation tools (e.g., tables, plots, and relevant figures)
-- discuss the overall pipelines and experimental results, highlighting their strengths and limitations and drawing evidence-based conclusions
+- discuss the overall pipelines and experimental results, highlighting their strengths and limitations and drawing evidence-based conclusions.
